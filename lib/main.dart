@@ -1,5 +1,6 @@
+import 'package:coffe_ordring_app/screens/choosing_page.dart';
 import 'package:flutter/material.dart';
-import 'package:coffe_ordring_app/screens/coffee_home_page.dart';
+import 'package:coffe_ordring_app/screens/coffee_&_milk.dart';
 
 void main() {
   runApp(const MyApp());
@@ -30,7 +31,7 @@ class MyApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
-      home: const CoffeeHomePage(),
+      home: const ChoosingPage(),
     );
   }
 }
