@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'coffee_&_milk.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class ChoosingPage extends StatefulWidget {
   const ChoosingPage({super.key});
@@ -15,10 +16,11 @@ class _ChoosingPageState extends State<ChoosingPage> {
       appBar: AppBar(
         title: const Text("Choose a Category"),
         centerTitle: true,
-        backgroundColor: Colors.brown,
-        foregroundColor: Colors.white,
+        backgroundColor: Color(0xFFF5E6D3),
+        foregroundColor: Colors.brown.shade400,
       ),
-      body: Padding(
+      body: Container(
+        color: const Color(0xFFF5E6D3),
         padding: const EdgeInsets.all(16),
         child: GridView.count(
           crossAxisCount: 2,
@@ -79,15 +81,15 @@ class _ChoosingPageState extends State<ChoosingPage> {
       borderRadius: BorderRadius.circular(20),
       child: Container(
         decoration: BoxDecoration(
-          color: color.withOpacity(0.15),
+          color: color.withValues(alpha: 0.15),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
             color: color,
-            width: 2,
+            width: 2.w,
           ),
           boxShadow: [
             BoxShadow(
-              color: color.withOpacity(0.2),
+              color: color.withValues(alpha: 0.2),
               blurRadius: 8,
               offset: const Offset(0, 4),
             ),

@@ -1,4 +1,7 @@
+// ignore_for_file: file_names
+
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class CoffeeHomePage extends StatefulWidget {
   const CoffeeHomePage({super.key});
@@ -96,17 +99,17 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                 ClipRRect(
                   borderRadius: BorderRadius.circular(12),
                   child: SizedBox(
-                    width: 80,
-                    height: 80,
+                    width: 80.w,
+                    height: 80.h,
                     child: Image.asset(
                       coffee['image']!,
-                      width: 80,
-                      height: 80,
+                      width: 80.w,
+                      height: 80.h,
                       fit: BoxFit.cover,
                       alignment: Alignment.center,
                       errorBuilder: (context, error, stackTrace) => Container(
-                        width: 80,
-                        height: 80,
+                        width: 80.w,
+                        height: 80.h,
                         decoration: BoxDecoration(
                           color: Colors.brown.shade100,
                           borderRadius: BorderRadius.circular(12),
