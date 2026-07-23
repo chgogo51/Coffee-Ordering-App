@@ -18,7 +18,14 @@ dev_dependencies:
   flutter_launcher_icons: ^0.13.1
   flutter_bloc: ^8.1.2
   flutter_screenutil: ^5.9.3
-
+  dots_indicator: ^4.0.1
+  animated_widgets: ^1.1.0
+  bluetooth_identifiers: ^1.1.1
+  wifi_connector: ^2.0.0
+  
+  
+  
+  
 flutter:
   uses-material-design: true
 
